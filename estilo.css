@@ -1,0 +1,12 @@
+:root{--verde:#1F6B4F;--verde-claro:#A8F2CF;--guinda:#8F2F3D;--fondo:#F7FAF6;--texto:#181D1A}
+*{box-sizing:border-box}
+body{margin:0;font-family:Montserrat,Arial,sans-serif;background:var(--fondo);color:var(--texto);line-height:1.6}
+header{background:var(--verde);color:#fff;padding:40px 16px;text-align:center}
+header img{width:96px;height:96px;border-radius:22px}
+h1{font-family:"Abril Fatface",Georgia,serif;font-weight:400;font-size:2.4rem;margin:12px 0 4px}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+h2{color:var(--verde);margin-top:32px}
+.tarjeta{background:#fff;border-radius:6px 20px 6px 20px;padding:16px 20px;margin:12px 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.tarjeta b{color:var(--guinda)}
+a{color:var(--guinda)}
+footer{text-align:center;font-size:.85rem;color:#555;padding:24px 16px}
