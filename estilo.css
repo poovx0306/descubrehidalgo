@@ -1,12 +1,12 @@
-:root{--verde:#1F6B4F;--verde-claro:#A8F2CF;--guinda:#8F2F3D;--fondo:#F7FAF6;--texto:#181D1A}
+:root{--azul:#0B3A82;--verde:#1E7B3A;--amarillo:#F2B705;--fondo:#F6F8FC;--texto:#151A23}
 *{box-sizing:border-box}
-body{margin:0;font-family:Montserrat,Arial,sans-serif;background:var(--fondo);color:var(--texto);line-height:1.6}
-header{background:var(--verde);color:#fff;padding:40px 16px;text-align:center}
-header img{width:96px;height:96px;border-radius:22px}
-h1{font-family:"Abril Fatface",Georgia,serif;font-weight:400;font-size:2.4rem;margin:12px 0 4px}
+body{margin:0;font-family:Barlow,Arial,sans-serif;background:var(--fondo);color:var(--texto);line-height:1.6}
+header{background:var(--azul);color:#fff;padding:40px 16px;text-align:center;border-bottom:6px solid var(--amarillo)}
+header img{width:96px;height:96px}
+h1{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:3rem;letter-spacing:1px;margin:12px 0 4px}
 main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
-h2{color:var(--verde);margin-top:32px}
-.tarjeta{background:#fff;border-radius:6px 20px 6px 20px;padding:16px 20px;margin:12px 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
-.tarjeta b{color:var(--guinda)}
-a{color:var(--guinda)}
+h2{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:1.8rem;letter-spacing:1px;color:var(--azul);margin-top:32px}
+.tarjeta{background:#fff;border-left:6px solid var(--verde);border-radius:4px 16px 4px 16px;padding:16px 20px;margin:12px 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.tarjeta b{color:var(--azul)}
+a{color:var(--azul);font-weight:700}
 footer{text-align:center;font-size:.85rem;color:#555;padding:24px 16px}
